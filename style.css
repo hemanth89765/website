@@ -1,0 +1,36 @@
+/* style.css */
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 150px;
+}
+
+.search-box {
+  width: 500px;
+  padding: 10px;
+  border: 2px solid red;
+  border-radius: 25px;
+  outline: none;
+  transition: 0.5s;
+  font-size: 16px;
+}
+
+.search-box:focus {
+  border-color: green;
+  box-shadow: 0 0 8px rgba(0, 200, 155, 0.5);
+}
+
+.search-button {
+  margin-left: 30px;
+  padding: 10px 20px;
+  border: none;
+  background-color: #FF5733;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-button:hover {
+  background-color: #0056b3;
+}
